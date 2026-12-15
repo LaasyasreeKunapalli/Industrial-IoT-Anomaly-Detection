@@ -38,7 +38,9 @@ X_train, X_test, y_train, y_test = train_test_split(
 model = joblib.load("models/random_forest_model.pkl")
 
 # Make predictions
-y_pred = model.predict(X_test)
+y_prob = model.predict_proba(X_test)[:, 1]
+threshold = 0.30
+y_pred = (y_prob >= threshold).astype(int)
 
 # Display evaluation results
 print("CONFUSION MATRIX:")

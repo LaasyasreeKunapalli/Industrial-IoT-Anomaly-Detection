@@ -1,0 +1,13 @@
+flowchart TD
+    A[UCI AI4I Dataset] --> B[Data Analysis]
+    B --> C[Data Preprocessing]
+    C --> D[Feature Encoding]
+    D --> E[Train and Test Split]
+    E --> F[Random Forest Model]
+    F --> G[Model Evaluation]
+    G --> H[Save Trained Model]
+    H --> I[Streamlit Application]
+    I --> J[Enter Sensor Readings]
+    J --> K[Predict Failure Probability]
+    K --> L[Apply 30% Alert Threshold]
+    L --> M[Display Prediction and Alert]
