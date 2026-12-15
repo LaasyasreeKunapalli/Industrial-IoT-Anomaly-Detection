@@ -125,12 +125,13 @@ summary = pd.DataFrame({
 
 st.table(summary)
 
-    if probability >= threshold:
+if probability >= threshold:
         st.error("⚠️ Machine Failure Predicted")
-    else:
+    
+else:
         st.success("✅ No Machine Failure Predicted")
 
-    st.write(
+st.write(
     f"Estimated failure probability: {probability * 100:.2f}%"
 )
 
@@ -141,7 +142,7 @@ st.write(
 )
     
    
-    st.caption(
+st.caption(
         "This is a model prediction using a synthetic dataset, "
         "not a live industrial monitoring system."
     )
