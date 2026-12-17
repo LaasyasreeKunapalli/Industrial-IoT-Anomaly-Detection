@@ -1,4 +1,4 @@
-git remore add origin git remote add origin https://github.com/your-username/Industrial-IoT-Anomaly-Detection.git
+git remote add origin https://github.com/LaasyasreeKunapalli/Industrial-IoT-Anomaly-Detection.git
 __pycache__/
 *.pyc
 .venv/
